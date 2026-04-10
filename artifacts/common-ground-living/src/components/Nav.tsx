@@ -29,8 +29,8 @@ export function Nav() {
     <header 
       className={`fixed top-10 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled 
-          ? "bg-[#F5EDE4]/90 backdrop-blur-md shadow-sm py-3" 
-          : "bg-transparent py-5"
+          ? "bg-[#F5EDE4]/95 backdrop-blur-md shadow-sm py-3" 
+          : "bg-[#F5EDE4]/95 backdrop-blur-md py-5"
       }`}
     >
       <div className="container mx-auto px-4 md:px-6">
