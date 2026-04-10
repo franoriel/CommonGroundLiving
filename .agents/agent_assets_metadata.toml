@@ -5,7 +5,7 @@ outputs = []
 id = "iBWiSw1VaYUB5oiqbChfW"
 uri = "file://artifacts/common-ground-living/public/hero.png"
 type = "image"
-title = "Hopeful diverse community gathering"
+title = "generated_image"
 
 [[generated]]
 id = "rCOaehzykHunF_tiBaOex"
