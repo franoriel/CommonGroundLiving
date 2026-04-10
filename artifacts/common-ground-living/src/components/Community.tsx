@@ -54,7 +54,13 @@ export function Community() {
   };
 
   return (
-    <section id="community" className="py-24 md:py-32 bg-[#F5EDE4]">
+    <section
+      id="community"
+      className="py-24 md:py-32 bg-[#F5EDE4]"
+      style={{
+        backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='44'%3E%3Crect x='1' y='1' width='42' height='20' rx='1.5' fill='none' stroke='%238F7368' stroke-width='0.7' stroke-opacity='0.09'/%3E%3Crect x='45' y='1' width='42' height='20' rx='1.5' fill='none' stroke='%238F7368' stroke-width='0.7' stroke-opacity='0.09'/%3E%3Crect x='-21' y='23' width='42' height='20' rx='1.5' fill='none' stroke='%238F7368' stroke-width='0.7' stroke-opacity='0.09'/%3E%3Crect x='23' y='23' width='42' height='20' rx='1.5' fill='none' stroke='%238F7368' stroke-width='0.7' stroke-opacity='0.09'/%3E%3Crect x='67' y='23' width='42' height='20' rx='1.5' fill='none' stroke='%238F7368' stroke-width='0.7' stroke-opacity='0.09'/%3E%3C/svg%3E")`,
+      }}
+    >
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
           <span className="text-[#B29780] font-medium tracking-wider uppercase text-sm mb-4 block">
