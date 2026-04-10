@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Common Ground Living"
+version = "1.0.0"
+id = "artifacts/common-ground-living"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18858
+
+[services.development]
+run = "pnpm --filter @workspace/common-ground-living run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/common-ground-living", "run", "build" ]
+publicDir = "artifacts/common-ground-living/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18858"
+BASE_PATH = "/"

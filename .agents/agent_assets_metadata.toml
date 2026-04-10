@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "iBWiSw1VaYUB5oiqbChfW"
+uri = "file://artifacts/common-ground-living/public/hero.png"
+type = "image"
+title = "Hopeful diverse community gathering"
+
+[[generated]]
+id = "rCOaehzykHunF_tiBaOex"
+uri = "file://artifacts/common-ground-living/public/about.png"
+type = "image"
+title = "Warm community connection"
+
+[[generated]]
+id = "P87iQh_NpgJ8DifdastS4"
+uri = "file://artifacts/common-ground-living/public/programs.png"
+type = "image"
+title = "Skill building and forward looking"
