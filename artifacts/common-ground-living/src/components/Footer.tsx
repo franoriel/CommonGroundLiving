@@ -53,7 +53,7 @@ export function Footer() {
           <div>
             <h4 className="text-[#F5EDE4] font-serif text-lg font-bold mb-5">Contact</h4>
             <div className="space-y-3 text-sm text-[#C0A392]">
-              <p>Toronto, Ontario, Canada</p>
+              <p>Simcoe County, Ontario, Canada</p>
               <a
                 href="mailto:info@commongroundliving.ca"
                 className="block hover:text-[#F5EDE4] transition-colors"

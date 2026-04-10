@@ -15,7 +15,7 @@ export function Approach() {
     },
     {
       title: "Community Integration",
-      description: "We build bridges between our residents and the broader Toronto community, fostering connections that combat isolation.",
+      description: "We build bridges between our residents and the broader Simcoe County community, fostering connections that combat isolation.",
       icon: Users,
     },
     {

@@ -48,7 +48,7 @@ export function Contact() {
                 </div>
                 <h4 className="font-serif text-lg font-bold text-[#6F5D58] mb-1">Location</h4>
                 <p className="text-[#8F7368]">
-                  Toronto, Ontario<br />Canada
+                  Simcoe County, Ontario<br />Canada
                 </p>
               </div>
 

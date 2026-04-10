@@ -64,7 +64,7 @@ export function Community() {
             Reintegration is a community effort.
           </h2>
           <p className="text-lg text-[#8F7368] leading-relaxed">
-            No single organization can do this work alone. Common Ground Living is building a coalition across Toronto — connecting housing, employment, healthcare, and community into a web of support that makes lasting change possible.
+            No single organization can do this work alone. Common Ground Living is building a coalition across Simcoe County — connecting housing, employment, healthcare, and community into a web of support that makes lasting change possible.
           </p>
         </div>
 
@@ -105,7 +105,7 @@ export function Community() {
             Join our network.
           </h3>
           <p className="text-[#D9C0A9] text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-            We are actively seeking partners across Toronto who share our belief in second chances. Whether your organization provides services, space, employment, or expertise — there is a place for you in this work.
+            We are actively seeking partners across Simcoe County who share our belief in second chances. Whether your organization provides services, space, employment, or expertise — there is a place for you in this work.
           </p>
           <Button
             size="lg"

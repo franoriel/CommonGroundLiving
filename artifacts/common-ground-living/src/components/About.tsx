@@ -41,7 +41,7 @@ export function About() {
             
             <div className="space-y-6 text-[#8F7368] text-lg leading-relaxed">
               <p>
-                Based in Toronto, Canada, Common Ground Living is a new organization dedicated to providing transitional housing and wraparound support for individuals leaving the criminal justice system.
+                Based in Simcoe County, Ontario, Common Ground Living is a new organization dedicated to providing transitional housing and wraparound support for individuals leaving the criminal justice system.
               </p>
               <p>
                 We are not a government agency or a corporate institution. We are a community-centered organization that believes deeply in the humanity of every person, regardless of their past. We know that true reintegration requires more than just a roof—it requires a foundation of trust.
