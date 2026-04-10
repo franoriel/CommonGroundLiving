@@ -6,7 +6,7 @@ export function Nav() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   
-  const logoSrc = import.meta.env.BASE_URL + "logo.png";
+  const logoSrc = import.meta.env.BASE_URL + "logo-horizontal.png";
 
   useEffect(() => {
     const handleScroll = () => {
