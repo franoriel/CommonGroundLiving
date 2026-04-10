@@ -20,7 +20,8 @@ export function Footer() {
               <img
                 src={logoSrc}
                 alt="Common Ground Living"
-                className="h-12 w-auto object-contain brightness-200 saturate-0"
+                className="h-16 w-auto object-contain"
+                style={{ mixBlendMode: "screen" }}
                 onError={(e) => {
                   (e.target as HTMLImageElement).style.display = "none";
                 }}

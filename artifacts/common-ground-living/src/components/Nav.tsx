@@ -35,19 +35,16 @@ export function Nav() {
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
-          <a href="#home" className="flex items-center gap-3 z-50">
+          <a href="#home" className="flex items-center z-50">
             <img 
               src={logoSrc} 
               alt="Common Ground Living" 
-              className="h-10 w-auto object-contain"
+              className="h-16 w-auto object-contain"
+              style={{ mixBlendMode: "multiply" }}
               onError={(e) => {
-                // Fallback if logo is missing
                 (e.target as HTMLImageElement).style.display = 'none';
               }}
             />
-            <span className="font-serif font-bold text-xl tracking-tight text-[#6F5D58]">
-              Common Ground Living
-            </span>
           </a>
 
           {/* Desktop Nav */}
