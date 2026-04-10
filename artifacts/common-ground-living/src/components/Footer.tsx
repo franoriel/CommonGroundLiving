@@ -64,9 +64,25 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-[#8F7368]/40 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#AB8C75]">
+        <div className="border-t border-[#8F7368]/40 pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-[#AB8C75]">
           <p>&copy; {new Date().getFullYear()} Common Ground Living. All rights reserved.</p>
-          <p>Toronto, Ontario, Canada &mdash; Launching soon</p>
+
+          <div className="flex items-center gap-3">
+            <span className="text-[#AB8C75]">In collaboration with</span>
+            <a
+              href="https://immigration.simcoe.ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="opacity-80 hover:opacity-100 transition-opacity"
+              aria-label="Simcoe County"
+            >
+              <img
+                src="https://immigration.simcoe.ca/wp-content/themes/aoda-child-theme/img/logos/Simcoewhite.png"
+                alt="Simcoe County"
+                className="h-7 w-auto object-contain"
+              />
+            </a>
+          </div>
         </div>
       </div>
     </footer>
