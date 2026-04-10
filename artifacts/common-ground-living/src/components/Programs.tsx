@@ -47,7 +47,7 @@ export function Programs() {
   };
 
   return (
-    <section id="programs" className="py-24 md:py-32 bg-white">
+    <section id="programs" className="relative overflow-hidden pt-24 pb-40 md:pt-32 md:pb-48 bg-white">
       <div className="container mx-auto px-4 md:px-6">
 
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
@@ -108,6 +108,11 @@ export function Programs() {
           All programs are currently in development. We are actively engaging with community partners, funders, and government bodies to bring these services to life.
         </motion.p>
 
+      </div>
+      <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+        <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" className="w-full h-[90px]">
+          <path d="M0,45 C240,90 480,0 720,45 C960,90 1200,0 1440,45 L1440,90 L0,90 Z" fill="#F5EDE4"/>
+        </svg>
       </div>
     </section>
   );

@@ -55,7 +55,7 @@ export function Approach() {
   };
 
   return (
-    <section id="approach" className="py-24 md:py-32 bg-[#F5EDE4]">
+    <section id="approach" className="relative overflow-hidden pt-24 pb-40 md:pt-32 md:pb-48 bg-[#F5EDE4]">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-24">
           <span className="text-[#B29780] font-medium tracking-wider uppercase text-sm mb-4 block">Our Approach</span>
@@ -92,6 +92,11 @@ export function Approach() {
             </motion.div>
           ))}
         </motion.div>
+      </div>
+      <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+        <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" className="w-full h-[90px]">
+          <path d="M0,45 C240,0 480,90 720,45 C960,0 1200,90 1440,45 L1440,90 L0,90 Z" fill="#ffffff"/>
+        </svg>
       </div>
     </section>
   );
