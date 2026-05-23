@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, MapPin } from "lucide-react";
+import { Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Contact() {
@@ -29,7 +29,7 @@ export function Contact() {
               We would love to hear from you.
             </h2>
             <p className="text-lg text-[#8F7368] leading-relaxed max-w-2xl mx-auto">
-              Whether you are interested in donating, partnering, joining our team, or simply want to learn more — reach out and we will get back to you soon.
+              Whether you're interested in learning more, exploring ways to get involved, or simply connecting, we welcome you to reach out. We aim to respond as promptly as possible.
             </p>
           </div>
 
@@ -42,16 +42,6 @@ export function Contact() {
               transition={{ duration: 0.7 }}
               className="md:col-span-2 space-y-8"
             >
-              <div>
-                <div className="w-11 h-11 rounded-full bg-[#D9C0A9]/40 flex items-center justify-center mb-4">
-                  <MapPin className="w-5 h-5 text-[#8F7368]" />
-                </div>
-                <h4 className="font-serif text-lg font-bold text-[#6F5D58] mb-1">Location</h4>
-                <p className="text-[#8F7368]">
-                  Simcoe County, Ontario<br />Canada
-                </p>
-              </div>
-
               <div>
                 <div className="w-11 h-11 rounded-full bg-[#D9C0A9]/40 flex items-center justify-center mb-4">
                   <Mail className="w-5 h-5 text-[#8F7368]" />

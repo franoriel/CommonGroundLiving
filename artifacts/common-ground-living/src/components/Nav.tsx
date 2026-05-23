@@ -20,7 +20,6 @@ export function Nav() {
     { name: "About", href: "#about" },
     { name: "Approach", href: "#approach" },
     { name: "Programs", href: "#programs" },
-    { name: "Community", href: "#community" },
     { name: "Get Involved", href: "#get-involved" },
     { name: "Contact", href: "#contact" },
   ];

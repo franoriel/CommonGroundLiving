@@ -5,32 +5,32 @@ export function Approach() {
   const pillars = [
     {
       title: "Trauma-Informed Care",
-      description: "We recognize the widespread impact of trauma and integrate this understanding into every aspect of our environment and services.",
+      description: "All programs are grounded in trauma-informed principles, ensuring that services are delivered in a manner that prioritizes safety, dignity, and trust. We recognize the impact of lived experiences and embed this understanding into every level of care.",
       icon: Heart,
     },
     {
-      title: "Strength-Based",
-      description: "We focus on individuals' inherent strengths and capabilities, empowering them to take the lead in their own recovery and growth.",
+      title: "Strength-Based Practice",
+      description: "We work alongside individuals as partners in their journey, building on their strengths, resilience, and goals. Our approach promotes autonomy, self-efficacy, and long-term personal development.",
       icon: Shield,
     },
     {
       title: "Community Integration",
-      description: "We build bridges between our residents and the broader Simcoe County community, fostering connections that combat isolation.",
+      description: "We foster meaningful connections between individuals and the broader community, building pathways that reduce isolation and support long-term belonging and stability.",
       icon: Users,
     },
     {
-      title: "Safe Housing",
-      description: "We provide physical spaces that prioritize safety, comfort, and peace—environments that feel like home, not institutions.",
+      title: "Safe, Supportive Housing",
+      description: "We create environments that prioritize safety, comfort, and dignity—spaces that feel like home, not institutions.",
       icon: Home,
     },
     {
-      title: "Individualized Plans",
-      description: "We understand there is no single path forward. Support is tailored to each person's unique background, needs, and goals.",
+      title: "Individualized Support Plans",
+      description: "We recognize that no two journeys are the same. Each individual receives tailored support based on their unique circumstances, needs, and goals. Plans are adaptable and evolve over time, ensuring responsiveness to changing situations and long-term progress.",
       icon: UserCheck,
     },
     {
-      title: "Case Management",
-      description: "We offer dedicated, compassionate guidance to navigate complex systems, from healthcare to employment.",
+      title: "Case Management & System Navigation",
+      description: "We provide coordinated, ongoing support to help individuals navigate complex systems, including housing, healthcare, employment, and social services. Our model emphasizes continuity of care and strong partnerships across sectors.",
       icon: CheckSquare,
     },
   ];
@@ -60,14 +60,14 @@ export function Approach() {
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-24">
           <span className="text-[#B29780] font-medium tracking-wider uppercase text-sm mb-4 block">Our Approach</span>
           <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#6F5D58] mb-6">
-            A steady hand extended.
+            A steady hand, thoughtfully extended.
           </h2>
           <p className="text-lg text-[#8F7368]">
-            Reintegration is a journey that requires compassion, structure, and evidence-based support. Our model is built on pillars that prioritize the whole person.
+            Reintegration is a complex and deeply personal journey—one that requires compassion, structure, and evidence-informed support. Our approach is rooted in holistic care, recognizing that lasting change happens when individuals are supported as whole people, not just through services, but through meaningful connection and opportunity.
           </p>
         </div>
 
-        <motion.div 
+        <motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -75,7 +75,7 @@ export function Approach() {
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           {pillars.map((pillar, index) => (
-            <motion.div 
+            <motion.div
               key={index}
               variants={itemVariants}
               className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#D9C0A9]/30"

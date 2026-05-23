@@ -9,9 +9,8 @@ export function GetInvolved() {
       label: "Support",
       title: "Donate",
       description:
-        "Your generosity directly funds housing, wraparound services, and the people who make this work possible. Every contribution — large or small — helps someone take their next step forward.",
+        "Contributions help support the development and delivery of programs, services, and initiatives that respond to real and emerging needs. Every contribution—large or small—plays a role in building sustainable, community-focused solutions.",
       cta: "Make a Donation",
-      href: "#contact",
       accent: "#B29780",
     },
     {
@@ -19,9 +18,8 @@ export function GetInvolved() {
       label: "Collaborate",
       title: "Partner With Us",
       description:
-        "If your organization provides services, employment, space, or expertise that supports reintegration, we want to connect. We believe this work is stronger when it is shared.",
+        "We welcome opportunities to connect with organizations, professionals, and community partners across a range of sectors. Whether through shared knowledge, resources, or aligned initiatives, collaboration is central to meaningful and lasting impact.",
       cta: "Explore Partnership",
-      href: "#contact",
       accent: "#8F7368",
     },
     {
@@ -29,9 +27,8 @@ export function GetInvolved() {
       label: "Join Us",
       title: "Work With Us",
       description:
-        "We are building a team and volunteer base who believe in the mission. If you have skills, time, or a calling to support this work, we would love to hear from you.",
+        "As we continue to develop and expand, we are open to connecting with individuals who are interested in contributing their time, skills, or experience. Opportunities may evolve across various roles, including volunteer, professional, and community-based involvement.",
       cta: "Get in Touch",
-      href: "#contact",
       accent: "#6F5D58",
     },
   ];
@@ -64,7 +61,7 @@ export function GetInvolved() {
             There is a place for you in this work.
           </h2>
           <p className="text-lg text-[#8F7368] leading-relaxed">
-            Whether you give your time, your resources, or your organization's expertise, your involvement makes a tangible difference in someone's path forward.
+            Common Ground Living is built on connection, collaboration, and shared purpose. There are many ways to be part of this work, and involvement can take different forms as our organization continues to grow and evolve.
           </p>
         </div>
 

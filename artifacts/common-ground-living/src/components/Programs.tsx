@@ -1,31 +1,31 @@
 import { motion } from "framer-motion";
-import { Home, ShieldCheck, DoorOpen, Heart } from "lucide-react";
+import { Home, ShieldCheck, Navigation, Heart } from "lucide-react";
 
 export function Programs() {
   const programs = [
     {
-      icon: ShieldCheck,
-      title: "Bail House",
+      icon: Heart,
+      title: "Emergency Shelter (Low-Barrier)",
       description:
-        "Structured housing and supervision for individuals released on bail. Providing a stable, accountable environment that supports compliance with bail conditions while individuals await their court proceedings.",
+        "Safe, accessible shelter for individuals experiencing immediate housing instability, including those who may face barriers to traditional services. Services are grounded in dignity, safety, and respect.",
     },
     {
       icon: Home,
-      title: "Justice-Involved Supportive Housing",
+      title: "Transitional & Supportive Housing",
       description:
-        "Longer-term housing with comprehensive wraparound supports for individuals reintegrating into the community following involvement in the justice system. A place to rebuild, with people who believe in you.",
+        "Structured, longer-term housing paired with wraparound supports that promote stability, life skills development, and progression toward independent living.",
     },
     {
-      icon: DoorOpen,
-      title: "Justice-Release Shelter",
+      icon: Navigation,
+      title: "Reintegration & System Navigation Support",
       description:
-        "Immediate, safe housing for individuals leaving custody without stable housing to return to. Bridging the critical gap between release and stable reintegration with dignity and without barriers.",
+        "Coordinated support services that assist individuals in navigating complex systems, including housing, healthcare, employment, and social services—reducing barriers and improving continuity of care.",
     },
     {
-      icon: Heart,
-      title: "Low-Barrier Emergency Shelter",
+      icon: ShieldCheck,
+      title: "Justice-Involved Housing & Support",
       description:
-        "Designed for individuals with complex needs who may not be able to access traditional shelter services. A low-barrier space where everyone is welcomed, met where they are, and supported forward.",
+        "Structured housing and tailored supports for individuals involved in the criminal justice system, including those requiring supervised environments, stabilization, and reintegration support.",
     },
   ];
 
@@ -58,10 +58,10 @@ export function Programs() {
             </span>
           </div>
           <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#6F5D58] mb-6 leading-tight">
-            A flexible framework built for real needs.
+            A flexible framework built to respond to real and evolving needs.
           </h2>
           <p className="text-lg text-[#8F7368] leading-relaxed">
-            Common Ground Living is developing a continuum of housing and support programs that respond to the full range of circumstances individuals face when navigating the justice system. Each program is designed to meet people where they are.
+            Common Ground Living is developing a continuum of housing and support programs designed to meet individuals where they are—across a range of life circumstances, including housing instability, system involvement, and complex support needs. Our model is intentionally flexible, allowing for alignment across multiple sectors as community needs evolve.
           </p>
         </div>
 
@@ -78,11 +78,10 @@ export function Programs() {
               variants={itemVariants}
               className="group relative bg-[#F5EDE4] rounded-3xl p-8 md:p-10 border border-[#D9C0A9]/40 hover:border-[#B29780]/50 hover:shadow-lg transition-all duration-300 overflow-hidden"
             >
-              {/* Subtle decorative circle */}
               <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-[#D9C0A9]/20 group-hover:bg-[#D9C0A9]/35 transition-colors duration-300" />
 
               <div className="relative">
-                <div className="w-13 h-13 w-12 h-12 rounded-2xl bg-[#6F5D58]/8 bg-white border border-[#D9C0A9]/60 flex items-center justify-center mb-6 shadow-sm">
+                <div className="w-12 h-12 rounded-2xl bg-white border border-[#D9C0A9]/60 flex items-center justify-center mb-6 shadow-sm">
                   <program.icon className="w-6 h-6 text-[#B29780]" strokeWidth={1.5} />
                 </div>
 
@@ -105,7 +104,7 @@ export function Programs() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-center text-[#AB8C75] text-sm mt-12 max-w-xl mx-auto"
         >
-          All programs are currently in development. We are actively engaging with community partners, funders, and government bodies to bring these services to life.
+          All programs are in active development. Common Ground Living is engaging with community partners, funders, and stakeholders to design and implement responsive, high-quality services that adapt to diverse needs.
         </motion.p>
 
       </div>

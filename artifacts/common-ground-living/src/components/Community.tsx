@@ -1,58 +1,7 @@
 import { motion } from "framer-motion";
-import { Building2, Church, Briefcase, HeartHandshake, Stethoscope, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Community() {
-  const partners = [
-    {
-      icon: Building2,
-      title: "Government & Legal",
-      description: "Probation offices, legal aid organizations, and municipal housing agencies helping us navigate systems and advocate for residents.",
-    },
-    {
-      icon: Church,
-      title: "Faith Communities",
-      description: "Congregations and spiritual centers offering belonging, mentorship, and vital community connections to those rebuilding their lives.",
-    },
-    {
-      icon: Briefcase,
-      title: "Employers",
-      description: "Businesses committed to fair hiring practices who believe in the value and reliability of individuals with lived experience.",
-    },
-    {
-      icon: HeartHandshake,
-      title: "Social Services",
-      description: "Community organizations providing complementary services — food security, legal support, mental health resources, and more.",
-    },
-    {
-      icon: Stethoscope,
-      title: "Healthcare Providers",
-      description: "Clinics and practitioners who provide culturally competent, trauma-informed healthcare to our residents and the broader community.",
-    },
-    {
-      icon: GraduationCap,
-      title: "Education & Training",
-      description: "Colleges, training programs, and adult education providers creating accessible pathways to new skills and credentials.",
-    },
-  ];
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: { staggerChildren: 0.12 },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.6, ease: "easeOut" },
-    },
-  };
-
   return (
     <section
       id="community"
@@ -62,63 +11,38 @@ export function Community() {
       }}
     >
       <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
-          <span className="text-[#B29780] font-medium tracking-wider uppercase text-sm mb-4 block">
-            Community & Partnerships
-          </span>
-          <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#6F5D58] mb-6 leading-tight">
-            Reintegration is a community effort.
-          </h2>
-          <p className="text-lg text-[#8F7368] leading-relaxed">
-            No single organization can do this work alone. Common Ground Living is building a coalition across Simcoe County — connecting housing, employment, healthcare, and community into a web of support that makes lasting change possible.
-          </p>
-        </div>
-
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-50px" }}
-          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16"
-        >
-          {partners.map((partner, index) => (
-            <motion.div
-              key={index}
-              variants={itemVariants}
-              className="bg-white rounded-2xl p-7 border border-[#D9C0A9]/40 hover:border-[#B29780]/50 hover:shadow-md transition-all duration-300 group"
-            >
-              <div className="w-12 h-12 rounded-full bg-[#D9C0A9]/30 flex items-center justify-center mb-5 group-hover:bg-[#D9C0A9]/60 transition-colors">
-                <partner.icon className="w-6 h-6 text-[#8F7368]" />
-              </div>
-              <h3 className="font-serif text-xl font-bold text-[#6F5D58] mb-3">
-                {partner.title}
-              </h3>
-              <p className="text-[#8F7368] leading-relaxed text-sm">
-                {partner.description}
-              </p>
-            </motion.div>
-          ))}
-        </motion.div>
-
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="bg-[#6F5D58] rounded-3xl p-10 md:p-14 text-center max-w-4xl mx-auto"
+          className="max-w-3xl mx-auto text-center"
         >
-          <h3 className="font-serif text-3xl md:text-4xl font-bold text-[#F5EDE4] mb-6">
-            Join our network.
-          </h3>
-          <p className="text-[#D9C0A9] text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-            We are actively seeking partners across Simcoe County who share our belief in second chances. Whether your organization provides services, space, employment, or expertise — there is a place for you in this work.
-          </p>
+          <span className="text-[#B29780] font-medium tracking-wider uppercase text-sm mb-4 block">
+            Join Our Network
+          </span>
+          <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#6F5D58] mb-6 leading-tight">
+            Collaborate. Contribute. Create impact.
+          </h2>
+
+          <div className="space-y-5 text-[#8F7368] text-lg leading-relaxed mb-10">
+            <p>
+              Common Ground Living is building a network of partners, collaborators, and supporters who are aligned with our commitment to dignity, opportunity, and community care.
+            </p>
+            <p>
+              We welcome connection with organizations, professionals, and community members across a range of sectors. Whether you offer services, resources, space, knowledge, or simply share a vision for stronger, more responsive supports—there are many ways to be part of this work.
+            </p>
+            <p>
+              As our programs and initiatives continue to take shape, we are focused on building meaningful relationships that can evolve over time and respond to emerging needs.
+            </p>
+          </div>
+
           <Button
             size="lg"
-            className="bg-[#B29780] text-white hover:bg-[#AB8C75] rounded-full px-10 py-6 text-lg shadow-lg hover:shadow-xl transition-all"
+            className="bg-[#B29780] text-white hover:bg-[#8F7368] rounded-full px-10 py-6 text-lg shadow-md hover:shadow-lg transition-all"
             onClick={() => document.getElementById("get-involved")?.scrollIntoView({ behavior: "smooth" })}
           >
-            Partner With Us
+            Get In Touch
           </Button>
         </motion.div>
       </div>
